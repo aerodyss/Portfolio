@@ -1,0 +1,274 @@
+:root {
+   scroll-behavior: smooth;
+   --darker-bg: #1F2223;
+   --dark-bg: #26292B;
+   --mint-teal: #00C896;
+   --light-gray: #E0E0E0;
+   --dark-gray: #AFAFAF;
+}
+body {
+   background-color: var(--darker-bg);
+   color: var(--light-gray);
+   font-family: 'Inter', sans-serif;
+   line-height: 1.6;
+}
+/*--------------------------------------------------------------
+# Hero Section
+--------------------------------------------------------------*/
+.hero {
+   min-height: 80vh;
+   padding-top: 8rem;
+   padding-bottom: 8rem;
+   background-color: var(--darker-bg);
+}
+.hero-image-container {
+   padding: 10px;
+   border: 1px solid var(--dark-gray); 
+   max-width: 420px;
+   margin: 0 auto;
+}
+.hero-image-container img {
+   display: block;
+   width: 100%;
+}
+@media (min-width: 992px) {
+   .hero-image-container {
+      margin: 0;
+   }
+}
+.hero h1 {
+   font-size: 4rem;
+   color: var(--light-gray);
+}
+.hero h1 span {
+   color: var(--mint-teal);
+}
+.hero p {
+   color: var(--light-gray);
+   font-size: 20px;
+}
+.btn-custom {
+   background-color: var(--mint-teal);
+   border-color: var(--mint-teal);
+   color: var(--darker-bg);
+   font-weight: 600;
+   padding: 0.75rem 2rem;
+   transition: background-color 0.5s, border-color 0.5s;
+   border-radius: 0;
+}
+.btn-custom:hover {
+   background-color: #00A67A;
+   border-color: #00A67A;
+   color: var(--darker-bg);
+}
+.btn-outline-custom {
+   border-color: var(--mint-teal);
+   color: var(--mint-teal);
+   font-weight: 600;
+   padding: 0.75rem 2rem;
+   transition: background-color 0.5s, color 0.5s;
+   border-radius: 0;
+}
+.btn-outline-custom:hover {
+   background-color: var(--mint-teal);
+   color: var(--darker-bg);
+}
+@media (max-width:768px) {
+   .hero {
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+   }
+   .hero-image-container {
+      max-width: 220px;
+   }
+   .hero h1 {
+      font-size: 3rem;
+   }
+   .hero p {
+      font-size: 1rem;
+   }
+}
+/*--------------------------------------------------------------
+# About Section
+--------------------------------------------------------------*/
+.about{
+   background-color: var(--dark-bg);
+   border-top: 1px solid rgba(255, 255, 255, 0.05);
+   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+   display: flex;
+   align-items: center;
+   padding-top: 8rem;
+   padding-bottom: 8rem;
+}
+.about .card{
+   background: transparent;
+}
+.about .card h1{
+   font-size: 50px;
+   color: var(--mint-teal);
+}
+.about .card h5{
+   text-transform: uppercase;
+   font-size: 20px;
+   color: var(--mint-teal);
+}
+.about .card p{
+   font-size: 18px;
+   color: var(--light-gray);
+}
+.about .card{
+   border: 1px solid var(--light-gray);
+   border-radius: 0;
+}
+.about .card ul li{
+   color: var(--light-gray);
+}
+@media (max-width:768px){
+   .about{
+      height: 100%;
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+   }
+   .about .card h1{
+      font-size: 3rem;
+   }
+   .about .card h5{
+      font-size: 18px;
+   }
+   .about .card p{
+      font-size: 17px;
+   }
+}
+/*--------------------------------------------------------------
+# Projects Section
+--------------------------------------------------------------*/
+.projects{
+   background-color: var(--darker-bg);
+   border-top: 1px solid rgba(255, 255, 255, 0.05);
+   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+   display: flex;
+   align-items: center;
+   padding-top: 8rem;
+   padding-bottom: 8rem;
+}
+.projects .title h3{
+   font-size: 50px;
+   color: var(--mint-teal);
+}
+.projects .title p{
+   font-size: 20px;
+   color: var(--dark-gray);
+}
+.projects .card {
+   border-color: var(--dark-gray);
+   background-color: var(--dark-bg);
+   transition: transform 0.3s, box-shadow 0.3s;
+   border: 1px solid var(--light-gray);
+   border-radius: 0;
+   overflow: hidden;
+}
+.projects .card .card-body{
+   padding: 0;
+}
+.projects .card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 0 0 3px var(--mint-teal);
+}
+.projects .card .title{
+   padding: 13px;
+}
+.projects .card h5{
+   text-transform: uppercase;
+   font-weight: 600;
+   color: var(--mint-teal);
+}
+.projects .card p{
+   color: var(--light-gray);
+   font-size: 1rem;
+}
+.projects .card p a{
+   color: var(--mint-teal);
+   transition: .3s;
+}
+@media (max-width:768px){
+   .projects{
+      height: 100%;
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+   }
+   .projects .title h3{
+      font-size: 3rem;
+   }
+   .projects .title p{
+      font-size: 17px;
+   }
+}
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+.footer-section {
+   background-color: var(--dark-bg);
+   border-top: 1px solid rgba(255, 255, 255, 0.05);
+   display: flex;
+   align-items: center;
+}
+.footer-section h2 {
+   color: var(--mint-teal);
+}
+.footer-link, .social-icon {
+   transition: color 0.3s;
+   color: var(--dark-gray);
+}
+.footer-link:hover, .social-icon:hover {
+   color: var(--light-gray) !important;
+}
+/* Ensure images are responsive within their containers */
+.img-fluid {
+   max-width: 100%;
+   height: auto;
+}
+/*--------------------------------------------------------------
+# Modal
+--------------------------------------------------------------*/
+.modal .modal-content {
+   background-color: var(--dark-bg);
+   border-radius: 0;
+}
+.modal .modal-header span {
+   text-transform: uppercase;
+   color: var(--mint-teal);
+   font-weight: 600;
+}
+.modal .modal-header button {
+   color: var(--mint-teal);
+   background: transparent;
+   border: 0;
+}
+.modal .modal-body{
+   background-color: var(--darker-bg);
+   padding: 0;
+}
+.modal .modal-body .details {
+   padding: 1rem;
+   color: var(--light-gray);
+}
+.modal .modal-body .details p strong{
+   color: var(--mint-teal);
+}
+.modal .carousel-control-prev,
+.modal .carousel-control-next {
+   width: 5%;
+}
+.modal .carousel-control-prev-icon,
+.modal .carousel-control-next-icon {
+   background-color: var(--dark-bg);
+   border-radius: 50%;
+   padding: 1rem;
+   width: 35px; 
+   height: 35px;
+   transition: background-color 0.5s;
+}
+.modal .carousel-control-prev-icon:hover,
+.modal .carousel-control-next-icon:hover {
+   background-color: var(--mint-teal);
+}
